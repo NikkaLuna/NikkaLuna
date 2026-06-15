@@ -2,14 +2,19 @@
 
 ## About Me
 
-I'm a Data Engineer with 1.5+ years of production experience building scalable cloud data pipelines across Azure, AWS, Spark, Databricks, Synapse, ADF, and SQL Server. My background includes 100+ CDC pipelines, schema evolution handling, dimensional modeling, and QA/reconciliation frameworks, with a strong focus on reliability, auditability, and production readiness.
+I'm a Data Engineer with 1.5+ years of production experience building scalable cloud data platforms across Azure, AWS, Spark, Databricks, Synapse, ADF, and SQL Server. My background includes 100+ CDC pipelines, dimensional modeling, schema evolution, data quality frameworks, and production-grade ETL systems.
 
-This portfolio features batch and streaming data engineering projects built around real-world patterns such as incremental processing, CDC, medallion architecture, observability, and ML-ready data pipelines. Featured work includes AWS Glue ETL pipelines, Kafka → Delta streaming systems, and Databricks + MLflow workflows.
+In addition to traditional data engineering, I'm expanding into AI-powered data systems using Azure OpenAI, LangChain, RAG, structured outputs, and intelligent workflow automation. This portfolio highlights both production data engineering and AI-enhanced analytics projects, including Kafka streaming pipelines, Databricks + MLflow workflows, AWS Glue ETL, and Azure OpenAI-powered intelligence platforms.
 
-I bring both technical depth and business context through a B.S. in Software Engineering and an M.S. in Business Management, along with a documentation-first approach shaped by client-facing delivery, mentoring, and hands-on production engineering.
+I hold a B.S. in Software Engineering and an M.S. in Business Management, bringing both technical depth and business perspective to data and AI solutions.
 
 ## Featured Projects
 
+### AI / GenAI Data Engineering
+
+- [Kafka → Delta Lake → Azure OpenAI Intelligence Pipeline](https://github.com/NikkaLuna/kafka-delta-streaming-pipeline) *(AI-enhanced streaming analytics, anomaly detection, Azure OpenAI enrichment)*
+- [Transportation AI Document Intelligence Pipeline](https://github.com/NikkaLuna/transportation-ai-experiment) *(LangChain, OpenAI, RAG, structured outputs, validation, human review)*
+  
 ### Data Engineering
 - [Kafka Delta Streaming Pipeline](https://github.com/NikkaLuna/kafka-delta-streaming-pipeline)
 - [AWS Glue ETL Pipeline | S3 → Parquet → Athena](https://github.com/NikkaLuna/ai-datalakehouse-bronze-etl/tree/main)
