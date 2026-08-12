@@ -2,11 +2,13 @@
 
 ## About Me
 
-I'm a Data Engineer with 1.5+ years of production experience building scalable cloud data platforms across Azure, AWS, Spark, Databricks, Synapse, ADF, and SQL Server. My background includes 100+ CDC pipelines, dimensional modeling, schema evolution, data quality frameworks, and production-grade ETL systems.
+I'm a Cloud Data Engineer building production data platforms and enterprise AI applications across Azure, Python, SQL, CDC, and modern cloud architectures. My production experience includes engineering 100+ CDC pipelines, developing enterprise warehouse solutions, building metadata-driven observability frameworks, and optimizing high-volume data workloads.
 
-In addition to traditional data engineering, I'm expanding into AI-powered data systems using Azure OpenAI, LangChain, RAG, structured outputs, and intelligent workflow automation. This portfolio highlights both production data engineering and AI-enhanced analytics projects, including Kafka streaming pipelines, Databricks + MLflow workflows, AWS Glue ETL, and Azure OpenAI-powered intelligence platforms.
+More recently, I've independently designed and built an enterprise AI-assisted application integrating Python, Microsoft Graph, OAuth 2.0, REST APIs, Vertex AI, and LangChain. My work combines deterministic processing with LLM capabilities, structured outputs, observability, API orchestration, and human-in-the-loop safeguards.
 
-I hold a B.S. in Software Engineering and an M.S. in Business Management, bringing both technical depth and business perspective to data and AI solutions.
+My portfolio extends that production foundation into Spark, Databricks, Kafka, AWS, Delta Lake, MLflow, and AI-enabled data systems, with projects focused on streaming analytics, medallion architectures, machine learning, and LLM enrichment.
+
+I hold a B.S. in Software Engineering and an M.S. in Business Management & Leadership, combining technical engineering depth with client-facing delivery and business perspective.
 
 ## Featured Projects
 
