@@ -11,19 +11,9 @@ I’m a software engineer focused on Python backend systems, production data eng
 My professional work includes 100+ production CDC and ETL pipelines. I also independently built and owned an enterprise AI email automation framework end to end, integrating Outlook, shipment APIs, and LLM-assisted workflows.
 
 
-## What I build
-
-### Move the data
-
-CDC pipelines, streaming systems, ETL workflows, data lakes, and warehouse platforms.
-
-### Apply intelligence
-
-AI enrichment, document processing, RAG, structured outputs, anomaly detection, and human review.
-
-### Make it dependable
-
-Testing, validation, observability, diagnostics, replay workflows, and production safeguards.
+<p align="center">
+  <img src="./github-work-flow-mockup.svg" alt="How the work moves from signal to evidence">
+</p>
 
 ## Selected work
 
