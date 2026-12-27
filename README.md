@@ -1,14 +1,13 @@
-# Andrea Hayes
-
 ## I build systems that turn complexity into useful action.
+
+<p align="center">
+  <img src="./portfolio-systems-diagram.svg" alt="From data to action">
+</p>
 
 I’m a software engineer focused on Python backend systems, production data engineering, and applied AI.
 
 My professional work includes 100+ production CDC and ETL pipelines. I also independently built and owned an enterprise AI email automation framework end to end, integrating Outlook, shipment APIs, and LLM-assisted workflows.
 
-<p align="center">
-  <img src="./portfolio-systems-diagram.svg" alt="From data to action">
-</p>
 
 ## What I build
 
