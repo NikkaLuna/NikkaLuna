@@ -12,7 +12,11 @@ My professional work includes 100+ production CDC and ETL pipelines. I also inde
 
 
 <p align="center">
-  <img src="./github-work-flow-mockup.svg" alt="How the work moves from signal to evidence">
+  <img
+    src="./github-work-flow-mockup.svg"
+    alt="How the work moves from signal to evidence"
+    width="720"
+  >
 </p>
 
 ## Selected work
