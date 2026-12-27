@@ -6,13 +6,21 @@
 
 ## About Me
 
-I'm a Cloud Data Engineer building production data platforms and enterprise AI applications across Azure, Python, SQL, CDC, and modern cloud architectures. My production experience includes engineering 100+ CDC pipelines, developing enterprise warehouse solutions, building metadata-driven observability frameworks, and optimizing high-volume data workloads.
+I’m a software engineer focused on Python backend systems, production data engineering, and applied AI.
 
-More recently, I've independently designed and built an enterprise AI-assisted application integrating Python, Microsoft Graph, OAuth 2.0, REST APIs, Vertex AI, and LangChain. My work combines deterministic processing with LLM capabilities, structured outputs, observability, API orchestration, and human-in-the-loop safeguards.
+I’ve built and supported 100+ production CDC and ETL pipelines across Azure Data Factory, Azure Synapse, SQL Server, and enterprise data platforms.
 
-My portfolio extends that production foundation into Spark, Databricks, Kafka, AWS, Delta Lake, MLflow, and AI-enabled data systems, with projects focused on streaming analytics, medallion architectures, machine learning, and LLM enrichment.
+I also independently built and owned an enterprise AI email automation framework end to end, integrating Outlook, shipment APIs, and LLM-assisted workflows.
 
-I hold a B.S. in Software Engineering and an M.S. in Business Management & Leadership, combining technical engineering depth with client-facing delivery and business perspective.
+My work emphasizes reliable processing, testing, observability, and practical automation.
+
+## Focus Areas
+
+Python · Applied AI · Backend Systems · CDC · ETL · Azure · SQL · APIs · Testing · Observability
+
+## Portfolio
+
+[View my full portfolio](https://andreahayes-dev.com/)
 
 ## Featured Projects
 
