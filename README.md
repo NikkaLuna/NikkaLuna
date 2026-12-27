@@ -1,5 +1,9 @@
 # Welcome to My GitHub Project Portfolio
 
+<p align="center">
+  <img src="./portfolio-systems-diagram.svg" alt="From signal to system">
+</p>
+
 ## About Me
 
 I'm a Cloud Data Engineer building production data platforms and enterprise AI applications across Azure, Python, SQL, CDC, and modern cloud architectures. My production experience includes engineering 100+ CDC pipelines, developing enterprise warehouse solutions, building metadata-driven observability frameworks, and optimizing high-volume data workloads.
