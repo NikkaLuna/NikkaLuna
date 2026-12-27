@@ -1,4 +1,6 @@
-## I build systems that turn complexity into useful action.
+## I build the systems behind complex work.
+
+<p>&nbsp;</p>
 
 <p align="center">
   <img src="./portfolio-systems-diagram.svg" alt="From data to action">
