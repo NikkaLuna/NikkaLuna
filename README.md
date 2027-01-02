@@ -21,20 +21,20 @@ My professional work includes 100+ production CDC and ETL pipelines. I also inde
 
 ## Selected work
 
-- [Transportation AI Document Intelligence](https://github.com/NikkaLuna/transportation-ai-experiment)  
-  LangChain, RAG, structured outputs, validation, and human review.
+- [Nova - AI Career Intelligence Platform](https://github.com/NikkaLuna/nova)  
+  AI-powered job discovery, intelligent matching, personalized résumé generation, application tracking, and analytics.
 
 - [Kafka to Delta Lake Intelligence Pipeline](https://github.com/NikkaLuna/kafka-delta-streaming-pipeline)  
   Streaming analytics, anomaly detection, and Azure OpenAI enrichment.
 
+- [Transportation AI Document Intelligence](https://github.com/NikkaLuna/transportation-ai-experiment)  
+  LangChain, RAG, structured outputs, validation, and human review.
+
 - [AWS Glue Data Lakehouse Pipeline](https://github.com/NikkaLuna/ai-datalakehouse-bronze-etl/tree/main)  
   S3, Parquet, AWS Glue, and Athena.
 
-- [AI News ETL Pipeline](https://github.com/NikkaLuna/AI-News-ETL-Pipeline-with-Airflow)  
-  Airflow orchestration and automated data transformation.
-
 ## More projects
-
+- [AI News ETL Pipeline](https://github.com/NikkaLuna/AI-News-ETL-Pipeline-with-Airflow)  
 - [Real-Time Kafka Data Visualization](https://github.com/NikkaLuna/Real_Time_Kafka_Data_Stream_Visualization/tree/main)
 - [Dockerized Hive ETL Pipeline](https://github.com/NikkaLuna/Hive_Docker_ETL_Pipeline/tree/main)
 - [SQL Data Analysis Tool](https://github.com/NikkaLuna/DVD-Rental-SQL-Data-Analysis-Export-Tool)
