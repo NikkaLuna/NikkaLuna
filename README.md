@@ -21,7 +21,7 @@ My professional work includes 100+ production CDC and ETL pipelines. I also inde
 
 ## Selected work
 
-- [Nova - AI Career Intelligence Platform](https://github.com/NikkaLuna/nova)  
+- [Nova - AI Career Intelligence Platform](https://github.com/NikkaLuna/nova-ai-career-intelligence)
   AI-powered job discovery, intelligent matching, personalized résumé generation, application tracking, and analytics.
 
 - [Kafka to Delta Lake Intelligence Pipeline](https://github.com/NikkaLuna/kafka-delta-streaming-pipeline)  
